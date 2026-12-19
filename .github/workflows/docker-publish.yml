@@ -13,7 +13,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v6
-      - name: Log in to the Container registry
+      - name: Loguearse en el registro de contenedores
         uses: docker/login-action@v3
         with:
           registry: ghcr.io
